@@ -1,0 +1,4 @@
+// Top-level build file for the OpenHamClock Android app (TV, phone and tablet).
+plugins {
+    id("com.android.application") version "8.5.2" apply false
+}

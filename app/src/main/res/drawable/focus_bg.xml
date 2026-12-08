@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Check boxes and the slider: a gold box around the row the TV remote is on. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="6dp" />
+            <solid android:color="#26f2a900" />
+            <stroke android:width="2dp" android:color="@color/ohc_accent" />
+        </shape>
+    </item>
+    <item android:drawable="@android:color/transparent" />
+</selector>

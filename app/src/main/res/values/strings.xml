@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenHamClock</string>
+
+    <!-- The server opened on first start. Change it in the app's Settings. -->
+    <string name="default_server_url">https://openhamclock.com/</string>
+
+    <string name="error_title">Can\'t reach OpenHamClock</string>
+    <string name="error_body">Check the network connection (and Tailscale, if your server needs it), then try again.\n\nServer: %1$s</string>
+    <string name="old_webview_title">This device\'s web engine is too old</string>
+    <string name="old_webview_body">OpenHamClock needs Android System WebView (or Chrome) version %1$d or newer. This device has version %2$d.\n\nUpdate \"Android System WebView\" from the Play Store, then open the app again.</string>
+    <string name="retry">Retry</string>
+    <string name="try_anyway">Try anyway</string>
+    <string name="settings">Settings</string>
+
+    <string name="menu_title">OpenHamClock</string>
+    <string name="menu_reload">Reload</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_exit">Exit</string>
+    <string name="no_app_for_link">No app can open that link</string>
+
+    <string name="settings_title">OpenHamClock settings</string>
+    <string name="settings_server_label">Server address</string>
+    <string name="settings_server_hint">https://your-server/</string>
+    <string name="settings_server_help">The web address of the OpenHamClock server to show. Your own server (for example over Tailscale), or the public openhamclock.com.</string>
+    <string name="settings_use_public">Use openhamclock.com</string>
+    <string name="settings_keep_screen_on">Keep the screen on</string>
+    <string name="settings_fullscreen">Full screen (hide the status and navigation bars)</string>
+    <string name="settings_start_at_boot">Open OpenHamClock when the device starts</string>
+    <string name="settings_page_zoom">Page size: %1$d%%</string>
+    <string name="settings_page_zoom_help">Makes the whole dashboard bigger or smaller. Useful on TVs.</string>
+    <string name="settings_save">Save</string>
+    <string name="settings_cancel">Cancel</string>
+    <string name="settings_bad_url">Enter a web address starting with http:// or https://</string>
+    <string name="settings_overlay_needed">To open at start-up, allow OpenHamClock to \"Display over other apps\" on the next screen.</string>
+    <string name="settings_overlay_unavailable">This device has no \"Display over other apps\" screen. Start-up opening may not work on Android 10 and newer.</string>
+    <string name="settings_footer">Version %1$s · Web engine %2$s</string>
+</resources>

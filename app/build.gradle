@@ -1,0 +1,28 @@
+plugins {
+    id("com.android.application")
+}
+
+android {
+    namespace = "io.github.dkane00.openhamclock"
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = "io.github.dkane00.openhamclock"
+        minSdk = 21 // Android 5.0: covers Android TV, Google TV, Fire OS 5+, phones and tablets
+        targetSdk = 35
+        versionCode = 1
+        versionName = "1.0.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled = false
+            shrinkResources = false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}

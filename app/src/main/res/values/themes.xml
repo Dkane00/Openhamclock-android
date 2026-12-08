@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.OpenHamClock" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ohc_background</item>
+        <item name="android:colorAccent">@color/ohc_accent</item>
+        <item name="android:buttonStyle">@style/OhcButton</item>
+        <item name="android:statusBarColor">@color/ohc_background</item>
+        <item name="android:navigationBarColor">@color/ohc_background</item>
+    </style>
+
+    <style name="Theme.OpenHamClock.Settings" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ohc_background</item>
+        <item name="android:colorAccent">@color/ohc_accent</item>
+        <item name="android:buttonStyle">@style/OhcButton</item>
+        <item name="android:colorControlActivated">@color/ohc_accent</item>
+        <item name="android:textColorPrimary">@color/ohc_text</item>
+        <item name="android:textColorSecondary">@color/ohc_text_dim</item>
+        <item name="android:statusBarColor">@color/ohc_background</item>
+        <item name="android:navigationBarColor">@color/ohc_background</item>
+    </style>
+
+    <style name="OhcButton" parent="android:Widget.Material.Button">
+        <item name="android:background">@drawable/button_bg</item>
+        <item name="android:textColor">@color/ohc_text</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+</resources>
